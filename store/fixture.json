@@ -377,7 +377,6 @@
     "allowAnonymousTracker": true,
     "debugData1": null,
     "debugData2": null,
-    "logAnonymous": true,
     "endPointStrategy": 0,
     "dnsMode": "Default",
     "proxySettings": {
