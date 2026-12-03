@@ -1,1 +1,1 @@
-vpn,vpnhood,proxy,datenschutz,sicher,tunnel,open-source,self-host,zensur,entsperren,firewall
+proxy,datenschutz,tunnel,open source,privater server,verschlüsselung,dpi

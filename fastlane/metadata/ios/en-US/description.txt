@@ -30,7 +30,7 @@ Key Features:
 
 Customizable Options:
 
-• Cloak Mode: Disguises your VPN traffic as regular web traffic, so the networks it crosses can hardly tell you use a VPN. That makes it resistant to deep packet inspection (DPI) and gets you past VPN blocks and network restrictions.
+• Cloak Mode: Disguises your VPN traffic as regular web traffic, so the networks it crosses can hardly tell you use a VPN. That makes it resistant to deep packet inspection (DPI) and network restrictions.
 
 • Split Tunneling for Country: Keep traffic to your own country outside the tunnel, so local services that reject foreign IPs keep working and local connections stay fast.
 
@@ -49,7 +49,7 @@ Customizable Options:
 
 Why Choose VpnHood!?
 
-• Undetectable: Most VPNs hide what you do, but not that you use a VPN. VpnHood! looks like ordinary encrypted browsing, so your network can hardly tell, and DPI, firewalls and network restrictions have no VPN signature to catch.
+• Undetectable: Most VPNs hide what you do, but not that you use a VPN. VpnHood! looks like ordinary encrypted browsing, so your network can hardly tell, and DPI and network restrictions have no VPN signature to catch.
 
 • Constantly Evolving: VpnHood! keeps improving, so your connection stays private and keeps working on any network, even one that blocks VPNs.
 

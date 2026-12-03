@@ -1,1 +1,1 @@
-vpn,vpnhood,proxy,privacy,secure,tunnel,open source,self host,censorship,unblock,firewall
+प्रॉक्सी,गोपनीयता,सुरंग,ओपन सोर्स,निजी सर्वर,एन्क्रिप्शन,dpi

@@ -1,1 +1,1 @@
-vpn,vpnhood,proxy,gizlilik,güvenli,tünel,açık kaynak,sansür,engelsiz,firewall
+proxy,gizlilik,tünel,açık kaynak,özel sunucu,şifreleme,dpi

@@ -1,66 +1,66 @@
-NOT: Bu uygulama bir ERİŞİM ANAHTARI GEREKTİRİR.
+NOT: Bu uygulama bir erişim anahtarı GEREKTİRİR.
 
-VpnHood! CLIENT, açık kaynaklı ve .NET ile geliştirilen ilk VPN olan VpnHood! ENGINE gücüyle çalışan hızlı ve güvenli bir VPN'dir.
+VpnHood! CLIENT, açık kaynaklı ve .NET platformuyla tamamen geliştirilen ilk VPN olan VpnHood! ENGINE tarafından desteklenen hızlı, güvenli ve güvenilir bir VPN çözümüdür.
 
-VpnHood protokolünü kullanarak güvenli tüneller kuran bir istemci uygulamasıdır. Kamufle Modu'nda trafiği sıradan web gezintisi gibi görünür; böylece ağlar VPN kullandığınızı pek anlayamaz.
+VpnHood sunucularına VpnHood protokolünü kullanarak şifreli ve güvenli tüneller kuran bir istemci uygulamasıdır. Kamufle Modu sayesinde trafiğiniz normal web gezintisi gibi görünür, böylece geçtiği ağlar VPN kullandığınızı neredeyse hiç fark edemez.
 
-Kullanmak için bir erişim anahtarı gereklidir. Şu yöntemlerle edinebilirsiniz:
+Bu uygulamayı kullanmak için bir erişim anahtarı gerekir. Şu yöntemlerle edinebilirsiniz:
 
-• Arkadaşlarınızdan veya topluluklardan erişim anahtarları alın.
+• Dağıtan arkadaşlardan veya topluluklardan erişim anahtarları alın.
 
-• Üçüncü taraf satıcılardan erişim anahtarları satın alın.
+• Kendiniz veya arkadaşlarınız için üçüncü taraf satıcılardan erişim anahtarları satın alın.
 
-• Kendi VpnHood sunucunuzu kurun ve anahtarları kendiniz oluşturun.
+• Bir barındırma hizmetinde kendi VpnHood sunucunuzu kurun ve erişim anahtarlarını kendiniz oluşturun.
 
 
-Başlıca Özellikler:
+Temel Özellikler:
 
-• Reklamsız ve Ücretsiz: VpnHood! açık kaynaklıdır ve reklam içermez.
+• Reklamsız ve Ücretsiz: VpnHood! açık kaynaklıdır, tamamen ücretsizdir ve reklam içermez.
 
-• Kolay Kullanım: Tek dokunuşla bağlanın.
+• Kullanımı Kolay: Bağlan düğmesine basit bir dokunuşla VpnHood! bağlanabilirsiniz.
 
-• Hızlı ve Güvenli (Hız, sağlayıcınıza ve bağlantınıza göre değişebilir.)
+• Hızlı ve Güvenli (Hız, sunucu sağlayıcısına ve internet bağlantınıza göre değişebilir.)
 
-• Açık Kaynak: GitHub üzerindeki VpnHood altyapısıyla şeffaf ve güvenilirdir.
+• Açık Kaynak: Açık kaynaklı VpnHood motoru (GitHub üzerinde) üzerine inşa edilen VpnHood! şeffaf ve güvenilirdir.
 
-• .NET'teki İlk VPN: .NET platformuyla geliştirilen ilk VPN uygulamasıdır.
+• .NET'teki İlk VPN: VpnHood!, .NET platformuyla geliştirilen dünyadaki ilk VPN uygulamasıdır ve inovasyon ile teknik mükemmelliği sergiler.
 
-• IPv4 ve IPv6 Desteği: Maksimum uyumluluk sağlar.
+• IPv4 ve IPv6 Desteği: Maksimum uyumluluk ve performans sağlar.
 
 
 Özelleştirilebilir Seçenekler:
 
-• Kamufle Modu: VPN trafiğinizi normal web trafiği gibi gizler; böylece ağlar VPN kullandığınızı pek anlayamaz. Bu, onu derin paket incelemesine (DPI) karşı dirençli kılar ve VPN engellerini ve ağ kısıtlamalarını aşmanızı sağlar.
+• Kamufle Modu: VPN trafiğinizi normal web trafiği olarak gizler, böylece geçtiği ağlar VPN kullandığınızı neredeyse hiç fark edemez. Bu sayede derin paket incelemesine (DPI) ve ağ kısıtlamalarına karşı dirençli olur.
 
-• Split Tunneling for Country: Ülke trafiğinizi tünel dışında tutun.
+• Ülke için Bölünmüş Tünelleme: Kendi ülkenize giden trafiği tünelin dışında tutun; böylece yabancı IP'leri reddeden yerel hizmetler çalışmaya devam eder ve yerel bağlantılar hızlı kalır.
 
-• Split Tunneling for Domains: Hangi web sitelerinin tünelden geçeceğini seçin.
+• Alan Adları için Bölünmüş Tünelleme: Hangi web sitesi adreslerinin VPN tünelinden geçeceğini ve hangilerinin dışında kalacağını seçin.
 
-• Split Tunneling for IP Addresses: IP adreslerini VPN trafiğine dahil edin veya hariç tutun.
+• IP Adresleri için Bölünmüş Tünelleme: Belirli sunucu IP adreslerini VPN trafiğine dahil edin veya hariç tutun.
 
-• Split Tunneling for Local Network: Yerel ağınızı hariç tutun.
+• Yerel Ağ için Bölünmüş Tünelleme: VpnHood! kullanırken yerel kaynaklara erişimi korumak için yerel ağınızı hariç tutun.
 
-• Custom DNS: Kendi DNS sunucunuzu belirtin.
+• Özel DNS: Kendi DNS sunucunuzu belirterek varsayılan DNS sunucusunu değiştirin.
 
-• TCP, UDP & QUIC: En iyi performansı veren protokolü seçin.
+• TCP, UDP ve QUIC: Ağınızda en iyi performans gösteren aktarım protokolünü seçin.
 
-• Proxy Desteği: SOCKS veya HTTP proxy kullanın.
+• Proxy Desteği: Bağlantınızı manuel olarak girilen veya cihaz ayarlarınızdan alınan SOCKS ya da HTTP proxy'leri üzerinden yönlendirin.
 
 
 Neden VpnHood!?
 
-• Tespit Edilemez: Sıradan şifreli gezinti gibi görünür; ağınız VPN kullandığınızı pek anlayamaz, DPI, güvenlik duvarları ve ağ kısıtlamaları da hiçbir VPN izi bulamaz.
+• Tespit Edilemez: Çoğu VPN ne yaptığınızı gizler ancak VPN kullandığınızı gizlemez. VpnHood! sıradan şifreli gezinme gibi görünür; bu nedenle ağınız neredeyse hiç anlamaz ve DPI ile ağ kısıtlamalarının yakalayacağı bir VPN imzası yoktur.
 
-• Sürekli Gelişiyor: Bağlantınızın gizliliği korunur ve VPN'leri engelleyen ağlar dahil her ağda çalışır.
+• Sürekli Gelişiyor: VpnHood! gelişmeye devam eder, böylece bağlantınız gizli kalır ve VPN'leri engelleyenler dahil herhangi bir ağda çalışmaya devam eder.
 
 Gizliliğiniz:
 
-VpnHood! CLIENT hesap gerektirmez. Aktivitenizi kaydetmeyiz.
+VpnHood! CLIENT bir hesap gerektirmez ve asla kişisel bilgi istemez. Gezinme etkinliğinizi, ziyaret ettiğiniz web sitelerini veya trafiğinizin içeriğini kaydetmiyoruz.
 
 Gizlilik Politikası: https://www.vpnhood.com/legal/vpnhood-client/privacy-policy/
 
-7/24 Yanınızdayız!
+Günün Her Saatinde Yanınızdayız!
 
-[support@vpnhood.com](mailto:support@vpnhood.com) adresinden bize ulaşın.
+VpnHood'un özel müşteri destek ekibi size yardımcı olmak için 7/24 hazırdır. Herhangi bir sorunuz veya endişeniz varsa lütfen [support@vpnhood.com](mailto:support@vpnhood.com) adresinden bizimle iletişime geçin. Yardım etmek için her zaman buradayız!
 
 Katkıda Bulun: [https://github.com/vpnhood/VpnHood](https://github.com/vpnhood/VpnHood)

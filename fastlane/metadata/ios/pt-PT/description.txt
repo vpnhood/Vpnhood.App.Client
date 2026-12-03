@@ -1,68 +1,66 @@
 NOTA: Esta aplicação EXIGE UMA CHAVE DE ACESSO.
 
-VpnHood! CLIENT é uma solução VPN rápida, segura e fiável com o motor VpnHood! ENGINE, open-source e a primeira VPN desenvolvida em .NET.
+O VpnHood! CLIENT é uma solução VPN rápida, segura e fiável, potenciada pelo VpnHood! ENGINE, de código aberto e a primeira VPN desenvolvida totalmente com a plataforma .NET.
 
-Estabelece túneis encriptados para um servidor VPN através do protocolo VpnHood. No Modo invisível, o tráfego parece navegação web normal, pelo que as redes pelo caminho dificilmente percebem que está a usar uma VPN.
+É uma aplicação cliente que estabelece túneis encriptados para um servidor VPN usando o protocolo VpnHood. Com o Modo invisível, o seu tráfego parece navegação comum, pelo que as redes dificilmente detetam que usa uma VPN.
 
-É necessária uma chave de acesso para usar a aplicação. Pode obtê-la de várias formas:
+Para usar esta aplicação, precisa de uma chave de acesso:
 
-• Obter chaves de amigos ou comunidades.
+• Obtenha chaves de acesso através de amigos ou comunidades.
 
-• Comprar chaves a fornecedores externos.
+• Compre chaves de acesso a vendedores terceiros.
 
-• Criar o seu próprio servidor VpnHood num serviço de alojamento.
+• Configure o seu próprio servidor VpnHood num serviço de alojamento.
 
 
 Principais Características:
 
-• Gratuita e Sem Anúncios: VpnHood! é open-source, totalmente grátis e sem anúncios.
+• Gratuito e Sem Anúncios: O VpnHood! é de código aberto e totalmente gratuito.
 
-• Fácil de Usar: Conecte-se ao VpnHood! com um simples toque.
+• Fácil de Usar: Ligue-se com um simples toque no botão de ligação.
 
-• Rápida e Segura (A velocidade depende do fornecedor e da sua ligação.)
+• Rápido e Seguro (A velocidade pode variar consoante a ligação.)
 
-• Open Source: Construída sobre o motor VpnHood (no GitHub), é transparente e de confiança.
+• Código Aberto: Construído com o motor VpnHood no GitHub.
 
-• Primeira VPN em .NET: A primeira app VPN no mundo desenvolvida em .NET, demonstrando excelência técnica.
+• Primeira VPN em .NET: A primeira aplicação VPN desenvolvida em .NET.
 
 • Suporte IPv4 e IPv6: Máxima compatibilidade e desempenho.
 
 
 Opções Personalizáveis:
 
-• Modo invisível: Disfarça o tráfego VPN como tráfego web normal, pelo que as redes dificilmente percebem que está a usar uma VPN. Isto torna-o resistente à inspeção profunda de pacotes (DPI) e permite-lhe ultrapassar bloqueios de VPN e restrições de rede.
+• Modo invisível: Disfarça o seu tráfego de VPN como tráfego web normal, tornando-o resistente à inspeção profunda de pacotes (DPI) e restrições.
 
-• Split Tunneling por País: Mantenha o tráfego do seu país fora do túnel para manter serviços locais rápidos.
+• Túnel Dividido para País: Mantenha o tráfego do seu país fora do túnel.
 
-• Split Tunneling por Domínios: Escolha que endereços passam pelo túnel VPN e quais ficam de fora.
+• Túnel Dividido para Domínios: Escolha os endereços que passam pela VPN.
 
-• Split Tunneling por Endereços IP: Inclua ou exclua IPs específicos do tráfego VPN.
+• Túnel Dividido para IPs: Inclua ou exclua endereços IP específicos.
 
-• Split Tunneling para Rede Local: Exclua a rede local para manter o acesso a recursos locais.
+• Túnel Dividido para Rede Local: Exclua a rede local para aceder a recursos.
 
-• Custom DNS: Altere o DNS predefinido especificando o seu próprio.
+• DNS Personalizado: Altere o servidor DNS predefinido.
 
-• TCP, UDP e QUIC: Escolha o protocolo ideal para a sua rede.
+• TCP, UDP e QUIC: Escolha o melhor protocolo para a sua rede.
 
-• Suporte de Proxy: Envie a ligação através de proxies SOCKS ou HTTP.
+• Suporte de Proxy: Encaminhe a ligação através de proxies SOCKS ou HTTP.
 
 
 Porquê Escolher o VpnHood!?
 
-• Indetetável: O VpnHood! parece navegação encriptada normal, pelo que a sua rede dificilmente percebe que está a usar uma VPN, e o DPI, as firewalls e as restrições de rede não encontram qualquer assinatura de VPN.
+• Indetetável: O VpnHood! parece navegação encriptada comum.
 
-• Em Constante Evolução: O VpnHood! melhora continuamente, para que a sua ligação se mantenha privada e funcione em qualquer rede, mesmo nas que bloqueiam VPN.
+• Em Constante Evolução: Sempre a melhorar para funcionar em qualquer rede.
 
 A sua Privacidade:
 
-O VpnHood! CLIENT não exige conta nem dados pessoais. Não registamos a sua atividade de navegação.
-
-
+O VpnHood! CLIENT não requer conta nem pede dados pessoais. Não registamos a sua atividade.
 
 Política de Privacidade: https://www.vpnhood.com/legal/vpnhood-client/privacy-policy/
 
-Estamos Sempre Cá para Si!
+Apoio 24/7:
 
-A equipa de apoio do VpnHood está disponível 24/7. Contacte-nos em [support@vpnhood.com](mailto:support@vpnhood.com).
+Contacte-nos em [support@vpnhood.com](mailto:support@vpnhood.com).
 
 Contribuir: [https://github.com/vpnhood/VpnHood](https://github.com/vpnhood/VpnHood)

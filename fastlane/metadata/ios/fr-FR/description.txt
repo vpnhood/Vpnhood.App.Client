@@ -1,68 +1,66 @@
 REMARQUE : Cette application NÉCESSITE UNE CLÉ D'ACCÈS.
 
-VpnHood! CLIENT est une solution VPN rapide et fiable propulsée par VpnHood! ENGINE, open-source et premier VPN développé sous .NET.
+VpnHood! CLIENT est une solution VPN rapide, sécurisée et fiable propulsée par VpnHood! ENGINE, open source et premier VPN développé avec la plateforme .NET.
 
-Il établit des tunnels sécurisés vers un serveur VpnHood via le protocole VpnHood. En Mode furtif, son trafic ressemble à une navigation web ordinaire : les réseaux traversés peuvent difficilement savoir que vous utilisez un VPN.
+Il établit des tunnels sécurisés et chiffrés vers un serveur VPN via le protocole VpnHood. Grâce au Mode furtif, votre trafic ressemble à du web classique, rendant votre usage du VPN indétectable.
 
-Une clé d'accès est requise :
+Une clé d'accès est requise. Obtenez-la ainsi :
 
-• Obtenez des clés auprès de proches ou de communautés.
+• Obtenez des clés auprès d'amis ou de communautés.
 
 • Achetez des clés auprès de tiers.
 
 • Hébergez votre propre serveur VpnHood.
 
 
-Caractéristiques :
+Fonctionnalités clés :
 
-• Gratuit et sans pub : VpnHood! est open-source, 100 % gratuit et sans publicités.
+• Gratuit et sans pub : VpnHood! est open source, 100 % gratuit et sans publicité.
 
-• Facile d'utilisation : Connectez-vous en un simple tap.
+• Simple d'utilisation : Connectez-vous en un seul geste.
 
 • Rapide et sécurisé (La vitesse dépend de votre connexion).
 
-• Open Source : Basé sur le moteur VpnHood (sur GitHub), transparent et fiable.
+• Open Source : Transparent et fiable, basé sur le moteur sur GitHub.
 
-• Premier VPN en .NET : Pionnier développé avec la plateforme .NET.
+• Premier VPN en .NET : Innovation et excellence technique.
 
-• Support IPv4 & IPv6 : Compatibilité et performances maximales.
+• Support IPv4 et IPv6 : Performance maximale.
 
 
 Options personnalisables :
 
-• Mode furtif : Déguise votre trafic VPN en trafic web classique, si bien que les réseaux traversés peuvent difficilement savoir que vous utilisez un VPN. Il résiste ainsi à l'inspection approfondie des paquets (DPI) et vous fait passer les blocages de VPN et les restrictions réseau.
+• Mode furtif : Déguise votre trafic en navigation classique, résistant aux restrictions.
 
-• Split Tunneling par pays : Gardez le trafic local hors du tunnel.
+• Tunneling scindé par pays : Gardez le trafic local hors du tunnel.
 
-• Split Tunneling par domaine : Choisissez les adresses web routées par le VPN.
+• Tunneling scindé par domaine : Choisissez les sites via le VPN.
 
-• Split Tunneling par IP : Incluez ou excluez des adresses IP.
+• Tunneling scindé par adresse IP : Gérez vos hôtes IP.
 
-• Split Tunneling réseau local : Excluez votre réseau local.
+• Tunneling scindé pour le réseau local : Préservez l'accès local.
 
-• Custom DNS : Définissez votre propre serveur DNS.
+• DNS personnalisé : Définissez votre propre serveur DNS.
 
-• TCP, UDP & QUIC : Choisissez le protocole idéal.
+• TCP, UDP et QUIC : Choisissez le meilleur protocole.
 
-• Proxy Support : Acheminez via des proxys SOCKS ou HTTP.
+• Prise en charge des proxys : Via SOCKS ou HTTP.
 
 
 Pourquoi choisir VpnHood!?
 
-• Indétectable : La plupart des VPN cachent ce que vous faites, mais pas le fait que vous utilisez un VPN. VpnHood! ressemble à une navigation chiffrée ordinaire : votre réseau peut difficilement le savoir, et le DPI, les pare-feu et les restrictions réseau ne trouvent aucune signature VPN.
+• Indétectable : Imite une navigation chiffrée standard.
 
-• En constante évolution : VpnHood! s'améliore sans cesse pour que votre connexion reste privée et fonctionne sur n'importe quel réseau, même celui qui bloque les VPN.
+• En constante évolution : Fonctionne même sur les réseaux restrictifs.
 
-Confidentialité :
+Votre vie privée :
 
-VpnHood! CLIENT ne requiert aucun compte ni info personnelle. Nous ne journalisons aucune activité.
-
-
+VpnHood! CLIENT ne requiert aucun compte ni donnée personnelle. Aucun journal de navigation n'est conservé.
 
 Politique de confidentialité : https://www.vpnhood.com/legal/vpnhood-client/privacy-policy/
 
-Support 24/7 !
+À votre écoute 24/7 !
 
-Contactez-nous sur [support@vpnhood.com](mailto:support@vpnhood.com).
+Contactez-nous à [support@vpnhood.com](mailto:support@vpnhood.com).
 
 Contribuer : [https://github.com/vpnhood/VpnHood](https://github.com/vpnhood/VpnHood)

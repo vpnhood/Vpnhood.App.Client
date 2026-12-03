@@ -1,64 +1,64 @@
 NOTA: Questa app RICHIEDE UNA CHIAVE DI ACCESSO.
 
-VpnHood! CLIENT è una VPN veloce e sicura basata sul motore ★★VpnHood! ENGINE★★, open source e sviluppato in .NET.
+VpnHood! CLIENT è una soluzione VPN veloce, sicura e affidabile basata su ★★VpnHood! ENGINE★★, open source e la prima VPN sviluppata interamente con la piattaforma .NET.
 
-Stabilisce tunnel crittografati verso i server VpnHood tramite l'omonimo protocollo. In Modalità camuffamento il suo traffico sembra una normale navigazione web, così le reti attraversate difficilmente capiscono che usi una VPN.
+È un'applicazione client che stabilisce tunnel crittografati e sicuri verso un server VPN utilizzando il protocollo VpnHood. Con la Modalità camuffamento, il traffico appare come una normale navigazione web, rendendo difficile per le reti capire che stai usando una VPN.
 
-È necessaria una chiave di accesso, ottenibile così:
+Per usare questa app è necessaria una chiave di accesso. Puoi ottenerla nei seguenti modi:
 
-▶ Da amici o community.
+▶ Ottieni chiavi di accesso da amici o community che le distribuiscono.
 
-▶ Acquistandola da terze parti.
+▶ Acquista chiavi di accesso per te o per i tuoi amici da venditori terzi.
 
-▶ Creando un server VpnHood personale.
+▶ Configura il tuo server VpnHood su un servizio di hosting e crea autonomamente le chiavi di accesso.
 
 
 Caratteristiche principali:
 
-★ Gratis e senza pubblicità: VpnHood! è open-source, gratuito e senza annunci.
+★ Gratis e senza pubblicità: VpnHood! è open source, completamente gratuita e priva di annunci.
 
-★ Semplice: Connettiti con un semplice tocco.
+★ Facile da usare: Connettiti a VpnHood! con un semplice tocco sul pulsante di connessione.
 
-★ Veloce e sicuro (la velocità varia in base al server e alla rete).
+★ Veloce e sicura (La velocità può variare a seconda del provider del server e della tua connessione Internet.)
 
-★ Open Source: Trasparente e affidabile su GitHub.
+★ Open Source: Basata sul motore open source VpnHood (su GitHub), VpnHood! è trasparente e affidabile.
 
-★ Primo in .NET: Innovazione e tecnologia all'avanguardia.
+★ Prima VPN in .NET: VpnHood! è la prima app VPN al mondo sviluppata con la piattaforma .NET, a dimostrazione di innovazione ed eccellenza tecnica.
 
-★ Compatibile: Supporta Android 7+, Android TV e Windows.
+★ Ampia compatibilità: Supporta Android 7 e versioni successive, inclusi Android TV e Windows.
 
-★ Supporto IPv4 e IPv6.
+★ Supporto IPv4 e IPv6: Garantisce massima compatibilità e prestazioni.
 
 
 Opzioni personalizzabili:
 
-✔ Split Tunneling per app: Scegli quali app usare con VpnHood!.
+✔ Split Tunneling per app: Scegli quali app usano VpnHood! con opzioni di filtro flessibili. Puoi escluderle, includerle o selezionarle tutte.
 
-✔ Split Tunneling per paese: Escludi il traffico locale per mantenere la velocità.
+✔ Split Tunneling per paese: Escludi il traffico del tuo paese dal tunnel, così i servizi locali che rifiutano IP stranieri continuano a funzionare e le connessioni locali restano veloci.
 
-✔ Split Tunneling per rete locale: Accedi alle risorse locali.
+✔ Split Tunneling per rete locale: Escludi la tua rete locale per mantenere l'accesso alle risorse locali mentre usi VpnHood!.
 
-✔ TCP, UDP e QUIC: Scegli il protocollo migliore.
+✔ TCP, UDP e QUIC: Scegli il protocollo di trasporto che offre le prestazioni migliori sulla tua rete.
 
-✔ Supporto Proxy: Usa proxy SOCKS o HTTP.
+✔ Supporto proxy: Instrada la connessione tramite proxy SOCKS o HTTP, inseriti manualmente o presi dalle impostazioni del dispositivo.
 
 
 Perché scegliere VpnHood!?
 
-▶ Irrintracciabile: Quasi tutte le VPN nascondono ciò che fai, ma non il fatto che usi una VPN. VpnHood! sembra una normale navigazione cifrata, così la tua rete difficilmente se ne accorge, e DPI, firewall e restrizioni di rete non trovano alcuna firma VPN.
+▶ Non rilevabile: Molte VPN nascondono cosa fai, ma non che usi una VPN. VpnHood! appare come una normale navigazione crittografata, quindi la rete difficilmente se ne accorge e i blocchi DPI o di rete non hanno una firma VPN da intercettare.
 
-▶ In costante evoluzione: VpnHood! migliora di continuo perché la tua connessione resti privata e funzioni su qualsiasi rete, anche su quelle che bloccano le VPN.
+▶ In costante evoluzione: VpnHood! migliora continuamente per mantenere la tua connessione privata e funzionante su qualsiasi rete, persino quelle che bloccano le VPN.
 
 La tua privacy:
 
-VpnHood! CLIENT non richiede account né dati personali. Non registriamo la tua attività di navigazione.
+VpnHood! CLIENT non richiede un account e non chiede mai informazioni personali. Non registriamo la tua attività di navigazione, i siti web che visiti o il contenuto del tuo traffico.
 
-Dati diagnostici anonimi aiutano a risolvere i problemi. Disattivabili in Impostazioni > Privacy. Non vendiamo i tuoi dati.
+L'app può inviare dati anonimi di utilizzo e diagnostica (come versione dell'app, lingua, risultati di connessione e messaggi di errore) per aiutarci a trovare e risolvere i problemi. È identificata solo da un ID pseudonimo, non dal tuo nome o recapiti, e puoi disattivarla in qualsiasi momento in Impostazioni > Privacy. Non vendiamo né condividiamo mai i tuoi dati con terze parti per i loro scopi.
 
 Informativa sulla privacy: https://www.vpnhood.com/legal/vpnhood-client/privacy-policy/
 
-Siamo sempre con te!
+Siamo a tua disposizione 24 ore su 24!
 
-Assistenza 24/7: [support@vpnhood.com](mailto:support@vpnhood.com).
+Il team di supporto clienti dedicato di VpnHood è disponibile 24/7. Per qualsiasi domanda o dubbio, contattaci all'indirizzo [support@vpnhood.com](mailto:support@vpnhood.com). Siamo sempre qui per aiutarti!
 
 Contribuisci: [https://github.com/vpnhood/VpnHood](https://github.com/vpnhood/VpnHood)

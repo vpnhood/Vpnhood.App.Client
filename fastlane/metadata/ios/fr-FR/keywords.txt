@@ -1,1 +1,1 @@
-vpn,vpnhood,proxy,confidentialite,securite,tunnel,opensource,autoheberge,censure,deblocage
+proxy,confidentialité,tunnel,open source,serveur privé,chiffrement,dpi

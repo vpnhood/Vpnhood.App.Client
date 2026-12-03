@@ -45,7 +45,7 @@ Customizable Options:
 
 Why Choose VpnHood!?
 
-▶ Undetectable: Most VPNs hide what you do, but not that you use a VPN. VpnHood! looks like ordinary encrypted browsing, so your network can hardly tell, and DPI, firewalls and network restrictions have no VPN signature to catch.
+▶ Undetectable: Most VPNs hide what you do, but not that you use a VPN. VpnHood! looks like ordinary encrypted browsing, so your network can hardly tell, and DPI and network restrictions have no VPN signature to catch.
 
 ▶ Constantly Evolving: VpnHood! keeps improving, so your connection stays private and keeps working on any network, even one that blocks VPNs.
 

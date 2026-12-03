@@ -1,64 +1,64 @@
 HINWEIS: Diese App ERFORDERT EINEN ZUGANGSSCHLÜSSEL.
 
-VpnHood! CLIENT ist eine schnelle und sichere VPN-Lösung auf Basis der ★★VpnHood! ENGINE★★, dem ersten Open-Source-VPN in .NET.
+VpnHood! CLIENT ist eine schnelle, sichere und zuverlässige VPN-Lösung, basierend auf der ★★VpnHood! ENGINE★★, dem ersten Open-Source-VPN, das vollständig mit der .NET-Plattform entwickelt wurde.
 
-Die App baut verschlüsselte Tunnel zu VpnHood-Servern auf. Im Tarnmodus sieht der Datenverkehr wie normales Surfen aus, sodass die Netzwerke unterwegs kaum erkennen können, dass Sie ein VPN nutzen.
+Es baut verschlüsselte Tunnel zu einem VPN-Server über das VpnHood-Protokoll auf. Dank Tarnmodus sieht Ihr Datenverkehr aus wie normales Surfen, sodass Netzwerke kaum erkennen, dass Sie ein VPN nutzen.
 
-Ein Zugangsschlüssel ist erforderlich. So ist er erhältlich:
+Zur Nutzung ist ein Zugangsschlüssel erforderlich. Sie erhalten ihn auf folgende Weise:
 
-▶ Von Freunden oder Communities.
+▶ Holen Sie sich Zugangsschlüssel von Freunden oder Communities.
 
-▶ Von Drittanbietern.
+▶ Kaufen Sie Zugangsschlüssel bei Drittanbietern.
 
-▶ Eigener VpnHood-Server auf einem Hosting-Dienst.
+▶ Richten Sie Ihren eigenen VpnHood-Server ein und erstellen Sie Schlüssel selbst.
 
 
-Hauptmerkmale:
+Hauptfunktionen:
 
-★ Kostenlos & Werbungslos: VpnHood! ist Open Source, komplett frei und ohne Werbung.
+★ Kostenlos & werbefrei: VpnHood! ist Open Source, komplett kostenlos und werbefrei.
 
-★ Einfach: Mit nur einem Klick verbinden.
+★ Einfach zu bedienen: Verbinden Sie sich mit nur einem Klick.
 
-★ Schnell & sicher (Geschwindigkeit ist abhängig von Server und Verbindung).
+★ Schnell & sicher (Geschwindigkeit ist abhängig von Server und Internetverbindung).
 
-★ Open Source: Transparent und vertrauenswürdig auf GitHub.
+★ Open Source: Basierend auf der Open-Source-Engine (auf GitHub), transparent und vertrauenswürdig.
 
-★ Erstes .NET-VPN: Höchste Innovation.
+★ Erstes .NET-VPN: VpnHood! ist das weltweit erste mit .NET entwickelte VPN.
 
-★ Kompatibel: Android 7+, Android TV und Windows.
+★ Breite Kompatibilität: Unterstützt Android 7+, Android TV und Windows.
 
-★ IPv4- & IPv6-Support: Maximale Leistung.
+★ IPv4- und IPv6-Unterstützung: Für maximale Leistung.
 
 
 Anpassbare Optionen:
 
-✔ Split Tunneling für Apps: Lege fest, welche Apps VpnHood! nutzen.
+✔ App-Split-Tunneling: Wählen Sie flexibel, welche Apps VpnHood! nutzen.
 
-✔ Split Tunneling nach Land: Lokaler Traffic bleibt außen vor.
+✔ Länder-Split-Tunneling: Leiten Sie den lokalen Datenverkehr am Tunnel vorbei.
 
-✔ Split Tunneling für das lokale Netzwerk: Zugriff auf lokale Ressourcen behalten.
+✔ Lokales Netzwerk ausschließen: Behalten Sie den Zugriff auf lokale Ressourcen.
 
-✔ TCP, UDP & QUIC: Wähle das beste Protokoll.
+✔ TCP, UDP & QUIC: Wählen Sie das beste Transportprotokoll für Ihr Netzwerk.
 
-✔ Proxy-Support: Leite Verbindungen über SOCKS- oder HTTP-Proxies.
+✔ Proxy-Unterstützung: Nutzen Sie SOCKS- oder HTTP-Proxies.
 
 
 Warum VpnHood!?
 
-▶ Unentdeckbar: Die meisten VPNs verbergen, was Sie tun, aber nicht, dass Sie ein VPN nutzen. VpnHood! sieht aus wie normales verschlüsseltes Surfen: Ihr Netzwerk erkennt es kaum, und DPI, Firewalls und Netzwerkbeschränkungen finden keine VPN-Signatur.
+▶ Nicht erkennbar: VpnHood! sieht aus wie normales Surfen, sodass DPI und Netzwerksperren kein VPN erkennen.
 
-▶ Ständig weiterentwickelt: VpnHood! wird laufend verbessert, damit Ihre Verbindung privat bleibt und in jedem Netzwerk funktioniert, auch in einem, das VPNs blockiert.
+▶ Ständig in Entwicklung: Bleibt privat und funktioniert selbst in strengen Netzwerken.
 
-Deine Privatsphäre:
+Ihre Privatsphäre:
 
-Kein Konto nötig, keine Abfrage persönlicher Daten. Wir protokollieren kein Surfverhalten.
+VpnHood! CLIENT erfordert kein Konto und fragt nicht nach persönlichen Daten. Wir protokollieren weder Ihre Browseraktivitäten noch den Inhalt Ihres Datenverkehrs.
 
-Anonyme Diagnosedaten helfen uns bei der Fehlerbehebung und sind in den Einstellungen deaktivierbar. Wir geben niemals Daten weiter.
+Die App kann anonyme Diagnosedaten senden, um Fehler zu beheben. Dies lässt sich jederzeit unter Einstellungen > Datenschutz deaktivieren. Wir verkaufen Ihre Daten niemals.
 
 Datenschutzrichtlinie: https://www.vpnhood.com/legal/vpnhood-client/privacy-policy/
 
-Wir sind rund um die Uhr für dich da!
+Wir sind rund um die Uhr für Sie da!
 
-Kontaktiere uns bei Fragen unter [support@vpnhood.com](mailto:support@vpnhood.com).
+Unser Support-Team hilft Ihnen gerne unter [support@vpnhood.com](mailto:support@vpnhood.com).
 
 Mitwirken: [https://github.com/vpnhood/VpnHood](https://github.com/vpnhood/VpnHood)

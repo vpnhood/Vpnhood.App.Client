@@ -1,67 +1,66 @@
 HINWEIS: Diese App ERFORDERT EINEN ZUGANGSSCHLÜSSEL.
 
-VpnHood! CLIENT ist eine schnelle, sichere VPN-Lösung mit der VpnHood! ENGINE (.NET Open-Source-VPN).
+VpnHood! CLIENT ist eine schnelle, sichere und zuverlässige VPN-Lösung, basierend auf der VpnHood! ENGINE, dem ersten Open-Source-VPN, das vollständig mit .NET entwickelt wurde.
 
-Erstellt verschlüsselte Tunnel zu VpnHood-Servern über das VpnHood-Protokoll. Im Tarnmodus sieht der Datenverkehr wie normales Surfen aus, sodass Netzwerke kaum erkennen, dass Sie ein VPN nutzen.
+Es baut verschlüsselte Tunnel zu einem VPN-Server auf. Dank Tarnmodus sieht Ihr Datenverkehr aus wie normales Surfen, sodass Netzwerke kaum erkennen, dass Sie ein VPN nutzen.
 
-Ein Zugangsschlüssel ist erforderlich:
+Zur Nutzung ist ein Zugangsschlüssel erforderlich:
 
-• Von Freunden oder Communitys erhalten.
+• Holen Sie sich Zugangsschlüssel von Freunden oder Communities.
 
-• Von Drittanbietern kaufen.
+• Kaufen Sie Zugangsschlüssel bei Drittanbietern.
 
-• Eigenen VpnHood-Server einrichten.
+• Richten Sie Ihren eigenen VpnHood-Server ein und erstellen Sie Schlüssel selbst.
 
 
 Hauptfunktionen:
 
-• Kostenlos & werbefrei: Open-Source und ohne Werbung.
+• Kostenlos & werbefrei: VpnHood! ist Open Source, kostenlos und werbefrei.
 
-• Einfache Bedienung: Verbindung per Fingertipp.
+• Einfach zu bedienen: Verbinden Sie sich mit nur einem Tippen.
 
-• Schnell und sicher.
+• Schnell & sicher (Geschwindigkeit ist abhängig von Server und Verbindung).
 
-• Open Source: Transparent auf GitHub.
+• Open Source: Transparent und vertrauenswürdig (auf GitHub).
 
-• Erstes .NET-VPN.
+• Erstes .NET-VPN: Das weltweit erste mit .NET entwickelte VPN.
 
-• IPv4 & IPv6 Support.
+• IPv4- & IPv6-Unterstützung: Für maximale Leistung.
 
 
-Optionen:
+Anpassbare Optionen:
 
-• Tarnmodus: Tarnt Ihren VPN-Verkehr als normalen Webverkehr, sodass Netzwerke kaum erkennen, dass Sie ein VPN nutzen. Das macht ihn resistent gegen Deep Packet Inspection (DPI) und bringt Sie an VPN-Sperren und Netzwerkbeschränkungen vorbei.
+• Tarnmodus: Tarnt VPN-Datenverkehr als normales Web-Browsing gegen DPI.
 
-• Split Tunneling für Länder: Lokaler Datenverkehr bleibt draußen.
+• Länder-Split-Tunneling: Lokaler Datenverkehr bleibt außerhalb des Tunnels.
 
-• Split Tunneling für Domains: Website-Adressen gezielt steuern.
+• Domain-Split-Tunneling: Bestimmen Sie, welche Websites das VPN nutzen.
 
-• Split Tunneling für IP-Adressen: IP-Filter einrichten.
+• IP-Split-Tunneling: Bestimmte IP-Adressen ein- oder ausschließen.
 
-• Split Tunneling für Heimnetzwerke: Lokalen Zugriff behalten.
+• Lokales Netzwerk ausschließen: Zugriff auf lokale Ressourcen behalten.
 
-• Custom DNS: Eignen DNS-Server festlegen.
+• Benutzerdefinierter DNS: Eigener DNS-Server.
 
-• TCP, UDP & QUIC: Protokoll frei wählen.
+• TCP, UDP & QUIC: Wählen Sie das beste Protokoll.
 
-• Proxy-Unterstützung: SOCKS oder HTTP.
+• Proxy-Unterstützung: Verbindung über SOCKS- oder HTTP-Proxies.
 
 
 Warum VpnHood!?
 
-• Unauffällig: Sieht aus wie normales verschlüsseltes Surfen, sodass Ihr Netzwerk kaum erkennt, dass Sie ein VPN nutzen; DPI, Firewalls und Netzwerkbeschränkungen finden keine VPN-Signatur.
+• Nicht erkennbar: VpnHood! sieht aus wie normales Surfen.
 
-• Ständige Weiterentwicklung: Ihre Verbindung bleibt privat und funktioniert in jedem Netzwerk, auch in einem, das VPNs blockiert.
+• Ständig in Entwicklung: Funktioniert auf jedem Netzwerk.
 
+Ihre Privatsphäre:
 
-Datenschutz:
-
-VpnHood! CLIENT erfordert kein Konto. Keine Protokollierung von Browseraktivitäten.
-
-
+VpnHood! CLIENT erfordert kein Konto und keine persönlichen Daten. Keine Protokollierung von Browseraktivitäten.
 
 Datenschutzrichtlinie: https://www.vpnhood.com/legal/vpnhood-client/privacy-policy/
 
-Support: [support@vpnhood.com](mailto:support@vpnhood.com).
+Wir sind rund um die Uhr für Sie da!
+
+Support unter [support@vpnhood.com](mailto:support@vpnhood.com).
 
 Mitwirken: [https://github.com/vpnhood/VpnHood](https://github.com/vpnhood/VpnHood)

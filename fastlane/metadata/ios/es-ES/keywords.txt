@@ -1,1 +1,1 @@
-vpn,vpnhood,proxy,privacidad,seguro,tunel,codigo abierto,autoalojado,censura,desbloqueo,firewall
+proxy,privacidad,túnel,código abierto,servidor privado,cifrado,dpi

@@ -1,61 +1,64 @@
 REMARQUE : Cette application NÉCESSITE UNE CLÉ D'ACCÈS.
 
-VpnHood! CLIENT est une solution VPN rapide, sécurisée et fiable propulsée par le ★★VpnHood! ENGINE★★, open source et premier VPN développé sous .NET.
+VpnHood! CLIENT est une solution VPN rapide, sécurisée et fiable propulsée par le ★★VpnHood! ENGINE★★, open source et premier VPN développé entièrement avec la plateforme .NET.
 
-Il établit des tunnels chiffrés et sécurisés via le protocole VpnHood. En Mode furtif, son trafic ressemble à une navigation web ordinaire : les réseaux traversés peuvent difficilement savoir que vous utilisez un VPN.
+Il établit des tunnels sécurisés et chiffrés vers un serveur VPN via le protocole VpnHood. Grâce au Mode furtif, votre trafic ressemble à de la navigation web classique, rendant votre usage du VPN indétectable.
 
-Une clé d'accès est requise :
+Une clé d'accès est requise. Obtenez-la ainsi :
 
 ▶ Obtenez des clés auprès d'amis ou de communautés.
 
 ▶ Achetez des clés auprès de revendeurs tiers.
 
-▶ Créez votre propre serveur VpnHood.
+▶ Créez votre propre serveur VpnHood et générez vos clés.
 
 
 Fonctionnalités clés :
 
 ★ Gratuit et sans pub : VpnHood! est open source, 100 % gratuit et sans publicité.
 
-★ Facile à utiliser : Connectez-vous en un seul clic.
+★ Simple d'utilisation : Connectez-vous à VpnHood! en un seul clic.
 
-★ Rapide et sécurisé
+★ Rapide et sécurisé (La vitesse dépend du serveur et de votre connexion).
 
-★ Open Source : Transparent et fiable.
+★ Open source : Basé sur le moteur VpnHood (sur GitHub), VpnHood! est transparent et fiable.
 
-★ Premier VPN en .NET
+★ Premier VPN en .NET : L'innovation et l'excellence technique au service de votre sécurité.
 
-★ Large compatibilité : Android 7+, Android TV et Windows.
+★ Large compatibilité : Prend en charge Android 7 et supérieur, Android TV et Windows.
 
-★ Support IPv4 et IPv6
+★ Prise en charge IPv4 et IPv6 : Performance et compatibilité maximales.
 
 
 Options personnalisables :
 
-✔ Split Tunneling par app
+✔ Tunneling scindé par application : Choisissez les applications qui utilisent VpnHood!.
 
-✔ Split Tunneling par pays
+✔ Tunneling scindé par pays : Gardez le trafic local hors du tunnel pour des services optimaux.
 
-✔ Split Tunneling réseau local
+✔ Tunneling scindé pour le réseau local : Conservez l'accès à vos ressources locales.
 
-✔ TCP, UDP et QUIC
+✔ TCP, UDP et QUIC : Choisissez le protocole de transport idéal.
 
-✔ Support Proxy (SOCKS / HTTP)
+✔ Prise en charge des proxys : Acheminez votre trafic via des proxys SOCKS ou HTTP.
 
 
 Pourquoi choisir VpnHood!?
 
-▶ Indétectable : La plupart des VPN cachent ce que vous faites, mais pas le fait que vous utilisez un VPN. VpnHood! ressemble à une navigation chiffrée ordinaire : votre réseau peut difficilement le savoir, et le DPI, les pare-feu et les restrictions réseau ne trouvent aucune signature VPN.
+▶ Indétectable : Le trafic ressemble à de la navigation chiffrée classique.
 
-▶ En constante évolution : VpnHood! s'améliore sans cesse pour que votre connexion reste privée et fonctionne sur n'importe quel réseau, même celui qui bloque les VPN.
-
+▶ En constante évolution : S'adapte à tous les réseaux, même restrictifs.
 
 Votre vie privée :
 
 VpnHood! CLIENT ne requiert aucun compte ni information personnelle. Aucun journal de navigation n'est conservé.
 
+L'application peut envoyer des données de diagnostic anonymes pour corriger les bugs. Désactivable à tout moment dans Paramètres > Confidentialité.
+
 Politique de confidentialité : https://www.vpnhood.com/legal/vpnhood-client/privacy-policy/
 
-Support 24/7 : [support@vpnhood.com](mailto:support@vpnhood.com)
+À votre écoute 24/7 !
+
+Contactez notre support à [support@vpnhood.com](mailto:support@vpnhood.com).
 
 Contribuer : [https://github.com/vpnhood/VpnHood](https://github.com/vpnhood/VpnHood)
