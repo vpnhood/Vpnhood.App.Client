@@ -1,3 +1,2 @@
-* Correção: Quando a VPN deixa de responder à aplicação, esta mostra em segundos que parou; antes o estado ficava congelado e Desligar não fazia nada
-* Correção: Com Dividir domínios ativo, as consultas DNS já não encravam: cerca de metade ficava retida e as aplicações esperavam pela sua própria nova tentativa
-* Atualização: A aplicação tem um novo ícone, com o nome numa fita no topo
+* Funcionalidade: O menu tem uma página de Créditos, que credita o VpnHood! ENGINE, o motor de código aberto da app, e a IP2Location, pelos dados de países usados pela app
+* Correção: Sem ligação, uma alteração que faz a app preparar de novo o Túnel dividido já não mostra a app a iniciar, o que escondia porque falhou a última ligação

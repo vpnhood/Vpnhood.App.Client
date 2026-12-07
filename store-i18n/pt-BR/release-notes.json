@@ -1,19 +1,6 @@
 {
-  "n_28c9e42712": "Correção: Quando a VPN para de responder ao app, o app mostra em segundos que ela parou; antes o status congelava e Desconectar não fazia nada",
-  "n_5d6af983d3": "Correção: Trocar de servidor enquanto a VPN ainda conecta não interrompe nem substitui mais a nova conexão; antes a tentativa anterior podia encerrá-la, ao falhar ou terminar atrasada",
-  "n_c459ae5a14": "Atualização: O app só aceita atualizações de uma chave de acesso por um link seguro (https); um link http comum permitia que qualquer um no caminho enviasse uma atualização e levasse você ao servidor dele",
-  "n_cc4c56781b": "Correção: Em aparelhos em turco, locais de servidor cujo código tem um “i”, como Irã ou Itália, aparecem e conectam corretamente",
-  "n_7d425ad619": "Correção: Quando uma conexão falha antes de a VPN abrir, o iPhone e a Apple TV sabem na hora; antes continuavam esperando",
-  "n_154695a28c": "Correção: Parar a VPN enquanto ela inicia a para de fato; antes ela podia subir depois ou deixar o iPhone e a Apple TV esperando",
-  "n_1ac6a06ab4": "Melhoria: Com uma lista de proxies, o app conecta assim que um deles alcança seu servidor e verifica o resto em segundo plano; antes verificava a lista toda primeiro",
-  "n_b1a3dd1013": "Correção: Quando nenhum dos seus proxies funciona, o app avisa; antes culpava o servidor se um proxy estava desativado, nunca testado ou recusava usuário e senha. Se o seu servidor cair atrás de proxies que funcionam, o app diz que o servidor está inacessível",
-  "n_5cbdae7203": "Correção: Com Dividir Domínios ativado, as consultas DNS não travam mais: cerca de metade ficava retida e os apps esperavam a própria nova tentativa",
-  "n_86885b7406": "Correção: Com Dividir Domínios ativado, um app cujo servidor fala primeiro, como SMTP, FTP ou MySQL, conecta em um segundo; antes esperava até desistir",
-  "n_467a8f37bf": "Atualização: Dividir Domínios não aceita mais `*`: `example.com` cobre o domínio e todos os subdomínios, como `*.example.com` fazia, e um `*` em outro lugar, como `*ads.example.com`, nunca correspondia a nada. Uma lista com `*` é recusada ao salvar e o app indica a entrada. Listas salvas antes perdem o `*.` do início das entradas, sem mudar nada",
-  "n_d185a39161": "Atualização: Em Dividir Domínios vence o domínio mais específico, então dá para criar exceções: com `google.com` excluído e `mail.google.com` incluído, o e-mail passa pela VPN e o resto do Google por fora; um site sob um domínio bloqueado também pode ser excluído ou incluído. Bloquear > Excluir > Incluir só decide para o mesmo domínio",
-  "n_a559814851": "Melhoria: Quando uma lista de divisão recusa uma entrada, o app explica o motivo no seu idioma e cita a entrada; listas de IP não recusam mais comentários que começam com espaços",
-  "n_df6cef4564": "Melhoria: Quando um anúncio falha ou o endereço do servidor não é encontrado, o app avisa no seu idioma, em vez de uma mensagem técnica em inglês",
-  "n_0297a28dd6": "Atualização: O app tem um novo ícone, com o nome em uma faixa no topo",
-  "n_fd437d9c81": "Melhoria: No Acesso Remoto você pode colar em qualquer campo, inclusive listas de IP e de proxies, um gerenciador de senhas pode preencher seu login e cada caractere digitado aparece",
-  "n_12e5156485": "Correção: A VPN não fica mais em Aguardando quando o aparelho muda para uma rede que não alcança o endereço do servidor, como um Wi-Fi sem IPv6 depois dos dados móveis: ela reconecta sozinha em cerca de um minuto"
+  "n_2ee66bf1ac": "Recurso: O menu tem uma página de Créditos, que credita o VpnHood! ENGINE, o motor de código aberto do app, e a IP2Location, pelos dados de países usados no app",
+  "n_809dad6f2a": "Correção: Voltar em uma página que pergunta antes de fechar não é mais ignorado depois que outra página assim foi deixada pela inicial enquanto perguntava",
+  "n_d2709b2e9e": "Correção: Desconectado, uma mudança que faz o app preparar o Túnel dividido de novo não mostra mais o app iniciando, o que escondia por que a última conexão falhou",
+  "n_2b74719e93": "Correção: Quando a loja não oferece nenhum plano Premium, a página Premium agora diz que a compra on-line não está disponível, com Tentar novamente, em vez de ficar vazia"
 }

@@ -1,3 +1,2 @@
-* Correction : Quand le VPN ne répond plus à l'application, celle-ci affiche son arrêt en quelques secondes ; avant, l'état se figeait et Déconnecter ne faisait rien
-* Correction : Avec Domaines personnalisés activé, les requêtes DNS ne bloquent plus : près de la moitié étaient retenues et les applications attendaient leur propre nouvel essai
-* Mise à jour : L'application a une nouvelle icône, avec son nom sur un ruban en haut
+* Fonctionnalité : Le menu propose une page Crédits, qui mentionne VpnHood! ENGINE, le moteur open source de l'app, et IP2Location, pour les données de pays utilisées
+* Correctif : Hors connexion, un changement qui fait préparer à nouveau le Split tunneling n'affiche plus l'app en démarrage, ce qui masquait la cause du dernier échec de connexion

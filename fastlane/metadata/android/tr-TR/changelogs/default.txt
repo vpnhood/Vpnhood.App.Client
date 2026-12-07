@@ -1,3 +1,2 @@
-* Düzeltme: VPN uygulamaya yanıt vermeyi bıraktığında uygulama saniyeler içinde durduğunu gösterir; önceden durum donuyor ve Bağlantıyı Kes işe yaramıyordu
-* Düzeltme: Alan Adlarını Ayır açıkken DNS sorguları artık takılmaz: yaklaşık yarısı bekletiliyor ve uygulamalar kendi yeniden denemelerini bekliyordu
-* Güncelleme: Uygulamanın yeni bir simgesi var; adı üstte bir şeridin üzerinde
+* Özellik: Menüde, uygulamanın üzerine kurulduğu açık kaynak motor VpnHood! ENGINE'i ve ülke verileri için IP2Location'ı anan bir Emeği Geçenler sayfası var
+* Düzeltme: Bağlı değilken Bölünmüş Tünelleme'yi yeniden hazırlatan bir değişiklik, uygulamayı artık başlıyor gibi göstermiyor; bu, son bağlantının neden başarısız olduğunu gizliyordu

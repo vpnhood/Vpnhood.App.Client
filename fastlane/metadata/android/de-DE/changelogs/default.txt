@@ -1,3 +1,2 @@
-* Fix: Antwortet das VPN der App nicht mehr, zeigt die App binnen Sekunden, dass es gestoppt ist; bisher fror der Status ein und „Trennen“ bewirkte nichts
-* Fix: Mit aktivem Domain-Filter stocken DNS-Abfragen nicht mehr: etwa die Hälfte wurde zurückgehalten, und Apps warteten auf ihren eigenen Neuversuch
-* Update: Die App hat ein neues Symbol, mit ihrem Namen auf einem Band oben
+* Feature: Das Menü hat eine Seite „Danksagungen“, die VpnHood! ENGINE nennt, die Open-Source-Engine der App, und IP2Location für die Länderdaten der App
+* Fix: Ändert sich ohne Verbindung etwas, das Split-Tunneling neu vorbereitet, zeigt die App nicht mehr den Start an, der den Grund des letzten Verbindungsfehlers verbarg

@@ -1,19 +1,6 @@
 {
-  "n_28c9e42712": "Correção: Quando a VPN deixa de responder à aplicação, esta mostra em segundos que parou; antes o estado ficava congelado e Desligar não fazia nada",
-  "n_5d6af983d3": "Correção: Mudar de servidor enquanto a VPN ainda está a ligar já não para nem substitui a nova ligação; antes a tentativa anterior podia terminá-la, ao falhar ou ao acabar tarde",
-  "n_c459ae5a14": "Atualização: A aplicação só aceita atualizações de uma chave de acesso por uma ligação segura (https); uma ligação http simples permitia a qualquer pessoa no caminho enviar uma atualização e levá-lo para o seu servidor",
-  "n_cc4c56781b": "Correção: Em dispositivos em turco, as localizações de servidor cujo código tem um «i», como o Irão ou a Itália, aparecem e ligam corretamente",
-  "n_7d425ad619": "Correção: Quando uma ligação falha antes de a VPN abrir, o iPhone e a Apple TV sabem de imediato; antes continuavam à espera",
-  "n_154695a28c": "Correção: Parar a VPN enquanto arranca para-a mesmo; antes podia ligar-se depois ou deixar o iPhone e a Apple TV à espera",
-  "n_1ac6a06ab4": "Melhoria: Com uma lista de proxies, a aplicação liga-se assim que um deles chega ao seu servidor e verifica os restantes em segundo plano; antes verificava primeiro a lista toda",
-  "n_b1a3dd1013": "Correção: Quando nenhum dos seus proxies funciona, a aplicação di-lo; antes culpava o servidor se um proxy estava desativado, nunca testado ou recusava o utilizador e a palavra-passe. Se o seu servidor estiver em baixo atrás de proxies que funcionam, a aplicação diz que o servidor está inacessível",
-  "n_5cbdae7203": "Correção: Com Dividir domínios ativo, as consultas DNS já não encravam: cerca de metade ficava retida e as aplicações esperavam pela sua própria nova tentativa",
-  "n_86885b7406": "Correção: Com Dividir domínios ativo, uma aplicação cujo servidor fala primeiro, como SMTP, FTP ou MySQL, liga-se num segundo; antes esperava até desistir",
-  "n_467a8f37bf": "Atualização: Dividir domínios já não aceita `*`: `example.com` abrange o domínio e todos os subdomínios, como `*.example.com` fazia, e um `*` noutro sítio, como `*ads.example.com`, nunca correspondia a nada. Uma lista com `*` é recusada ao guardar e a aplicação indica a entrada. As listas guardadas antes perdem o `*.` inicial das entradas, sem nada mudar",
-  "n_d185a39161": "Atualização: Em Dividir domínios ganha o domínio mais específico, para poder criar exceções: com `google.com` excluído e `mail.google.com` incluído, o correio passa pela VPN e o resto da Google por fora; um site sob um domínio bloqueado também pode ser excluído ou incluído. Bloquear > Excluir > Incluir só decide para o mesmo domínio",
-  "n_a559814851": "Melhoria: Quando uma lista de divisão recusa uma entrada, a aplicação explica o motivo no seu idioma e indica a entrada; uma lista de IP já não recusa comentários que começam com espaços",
-  "n_df6cef4564": "Melhoria: Quando um anúncio falha ou o endereço do servidor não é encontrado, a aplicação di-lo no seu idioma, em vez de uma mensagem técnica em inglês",
-  "n_0297a28dd6": "Atualização: A aplicação tem um novo ícone, com o nome numa fita no topo",
-  "n_fd437d9c81": "Melhoria: No Acesso remoto pode colar em qualquer campo, incluindo as listas de IP e de proxies, um gestor de palavras-passe pode preencher o seu início de sessão e cada carácter escrito é mostrado",
-  "n_12e5156485": "Correção: A VPN já não fica em A aguardar quando o dispositivo muda para uma rede que não chega ao endereço do servidor, como uma rede Wi-Fi sem IPv6 depois dos dados móveis: volta a ligar-se sozinha em cerca de um minuto"
+  "n_2ee66bf1ac": "Funcionalidade: O menu tem uma página de Créditos, que credita o VpnHood! ENGINE, o motor de código aberto da app, e a IP2Location, pelos dados de países usados pela app",
+  "n_809dad6f2a": "Correção: Retroceder numa página que pergunta antes de fechar já não é ignorado depois de outra página assim ter sido deixada pela inicial enquanto perguntava",
+  "n_d2709b2e9e": "Correção: Sem ligação, uma alteração que faz a app preparar de novo o Túnel dividido já não mostra a app a iniciar, o que escondia porque falhou a última ligação",
+  "n_2b74719e93": "Correção: Quando a loja não oferece nenhum plano Premium, a página Passar a Premium indica agora que a compra online não está disponível, com Tentar novamente, em vez de ficar vazia"
 }

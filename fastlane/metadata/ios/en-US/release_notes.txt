@@ -1,17 +1,4 @@
-* Fix: When the VPN stops answering the app, the app shows it stopped within seconds, where its status froze and Disconnect did nothing
-* Fix: Switching servers while the VPN is still connecting no longer stops or replaces the new connection, where the old connect could end it, by failing or by finishing late
-* Update: The app takes an access key's updates only from a secure (https) link, where a plain http link could bring an update from anyone on the way, which could send you to their server
-* Fix: On a device set to Turkish, server locations whose code has an "i", as Iran or Italy, show and connect right
-* Fix: When a connect fails before the VPN opens, iPhone and Apple TV hear of it at once, where they kept waiting
-* Fix: Stopping the VPN as it starts stops it, where it could come up after, or keep iPhone and Apple TV waiting
-* Improve: With a list of proxies, the app connects as soon as one of them reaches your server, and checks the rest in the background, where it checked the whole list first
-* Fix: When none of your proxies works, the app says so, where a proxy that was turned off or never tried, or one that refused its user name and password, made it blame the server; when your server is down behind proxies that work, the app says the server cannot be reached
-* Fix: With Split Domains on, DNS lookups no longer stall: about half of them were held back, and an app waited for its own retry
-* Fix: With Split Domains on, an app whose server speaks first, as with SMTP, FTP or MySQL, connects after a second, where it waited until it gave up
-* Update: Split Domains takes no `*`: `example.com` covers the domain and all its subdomains, as `*.example.com` did, and a `*` anywhere else, as `*ads.example.com`, never matched anything. A list with one is refused when you save it, and the app says which entry. A list saved before loses the `*.` at the start of its entries, which changes nothing
-* Update: In Split Domains, the most specific domain wins, so you can make exceptions: with `google.com` excluded and `mail.google.com` included, mail goes through the VPN and the rest of Google around it, and a site under a blocked domain can be excluded or included. Block > Exclude > Include decides only for the same domain
-* Improve: When a split list refuses an entry, the app says why in your language and names the entry; an IP list no longer refuses a comment line that starts with spaces
-* Improve: When an ad fails, or the server's address cannot be found, the app says so in your language, where it showed a technical message in English
-* Update: The app has a new icon, its name on a ribbon across the top
-* Improve: On Remote Access, you can paste into every box, IP and proxy lists included, a password manager can fill in your sign-in, and any character you type shows
-* Fix: The VPN no longer stays on Waiting after your device moves to a network that cannot reach the server's address, such as a Wi-Fi without IPv6 after mobile data: it connects again by itself within about a minute
+* Feature: The menu has a Credits page, which credits VpnHood! ENGINE, the open-source engine the app is built on, and IP2Location, for the country data the app uses
+* Fix: Back on a page that asks before it closes is no longer ignored after another such page was left for the home page while it asked
+* Fix: While you are not connected, a change that makes the app prepare your split tunneling again no longer shows the app as starting, which hid why the last connection failed
+* Fix: When the store offers none of the Premium plans, the Go Premium page now says online purchase is not available, with Try again, instead of showing no plans and no word

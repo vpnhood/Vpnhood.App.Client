@@ -1,3 +1,2 @@
-* Correzione: Se la VPN smette di rispondere all'app, l'app mostra in pochi secondi che si è fermata; prima lo stato si bloccava e Disconnetti non faceva nulla
-* Correzione: Con Gestione domini attiva, le richieste DNS non si bloccano più: circa metà venivano trattenute e le app aspettavano il proprio nuovo tentativo
-* Aggiornamento: L'app ha una nuova icona, con il nome su un nastro in alto
+* Funzionalità: Il menu ha una pagina Riconoscimenti, che cita VpnHood! ENGINE, il motore open source su cui si basa l'app, e IP2Location, per i dati sui paesi
+* Correzione: Da disconnessi, una modifica che fa preparare di nuovo lo Split Tunneling non mostra più l'app in avvio, cosa che nascondeva il motivo dell'ultimo errore di connessione
