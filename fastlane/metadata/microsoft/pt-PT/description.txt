@@ -1,0 +1,70 @@
+NOTA: Esta aplicação EXIGE UMA CHAVE DE ACESSO.
+
+O VpnHood! CLIENT é uma solução VPN rápida, segura e fiável, potenciada pelo VpnHood! ENGINE, de código aberto e a primeira VPN desenvolvida totalmente com a plataforma .NET.
+
+É uma aplicação cliente que estabelece túneis encriptados e seguros para um servidor VPN utilizando o protocolo VpnHood para servidores VpnHood. O protocolo VpnHood não tem impressão digital e não pode ser detetado pelos filtros de censura.
+
+Para utilizar esta aplicação, é necessária uma chave de acesso. Pode obter uma através dos seguintes métodos:
+
+• Obtenha chaves de acesso através de amigos ou comunidades que as distribuem.
+
+• Compre chaves de acesso para si ou para os seus amigos a vendedores terceiros.
+
+• Configure o seu próprio servidor VpnHood num serviço de alojamento e crie as suas próprias chaves de acesso.
+
+
+Principais Funcionalidades:
+
+• Gratuito e Sem Anúncios: O VpnHood! é de código aberto, totalmente gratuito e não contém anúncios.
+
+• Fácil de Utilizar: Pode ligar-se ao VpnHood! com um simples clique no botão Ligar.
+
+• Início rápido: A entrada "VpnHood! CLIENT - Quick Launch" no menu Iniciar abre a aplicação e liga de imediato.
+
+• Rápido e Seguro (A velocidade pode variar consoante o fornecedor do servidor e a sua ligação à Internet.)
+
+• Código Aberto: Construído com o motor VpnHood de código aberto (no GitHub), o VpnHood! é transparente e fiável.
+
+• Primeira VPN em .NET: O VpnHood! é a primeira aplicação VPN do mundo desenvolvida com a plataforma .NET — demonstrando inovação e excelência técnica.
+
+• Suporte IPv4 e IPv6: Garante máxima compatibilidade e desempenho.
+
+
+Opções Personalizáveis:
+
+• Modo invisível: Disfarça o seu tráfego de VPN como tráfego web normal, tornando-o resistente à inspeção profunda de pacotes, para que a ligação se mantenha fiável em redes com restrições.
+
+• Túnel Dividido para País: Mantenha o tráfego do seu país fora do túnel, para que os serviços locais que rejeitam IPs estrangeiros continuem a funcionar e as ligações locais se mantenham rápidas.
+
+• Túnel Dividido para Domínios: Escolha que endereços de sites passam pelo túnel VPN e quais ficam fora dele.
+
+• Túnel Dividido para Endereços IP: Inclua ou exclua endereços IP de anfitriões específicos do tráfego da VPN.
+
+• Túnel Dividido para Rede Local: Exclua a sua rede local para manter o acesso a recursos locais enquanto utiliza o VpnHood!.
+
+• DNS Personalizado: Altere o servidor DNS predefinido ao especificar o seu próprio.
+
+• TCP, UDP e QUIC: Escolha o protocolo de transporte com melhor desempenho na sua rede.
+
+• Suporte de Proxy: Encaminhe a sua ligação através de proxies SOCKS ou HTTP, introduzidos manualmente ou obtidos das definições do seu dispositivo.
+
+
+Porquê Escolher o VpnHood!?
+
+• Indetetável: O protocolo VpnHood! foi concebido para contornar os filtros de censura. É um protocolo seguro, sem qualquer impressão digital. Os seus padrões de tráfego são exatamente iguais aos de sites HTTPS comuns, o que o torna praticamente indistinguível.
+
+• Em Constante Evolução: O VpnHood! está empenhado na melhoria contínua e na inovação, para que desfrute de um acesso à internet sem restrições e sem censura. Experimente o VpnHood! hoje e descubra a verdadeira liberdade da web!
+
+A sua Privacidade:
+
+O VpnHood! CLIENT não requer uma conta e nunca pede informações pessoais. Não registamos a sua atividade de navegação, os sites que visita ou o conteúdo do seu tráfego.
+
+A aplicação pode enviar dados anónimos de utilização e diagnóstico - como a versão da aplicação, o idioma, os resultados de ligação e as mensagens de erro - para encontrarmos e corrigirmos problemas. Estes dados são identificados apenas por um ID pseudónimo, não pelo seu nome ou dados de contacto, e pode desativar o envio a qualquer momento em Definições > Privacidade. Nunca vendemos os seus dados nem os partilhamos com terceiros para fins próprios destes.
+
+Política de Privacidade: https://www.vpnhood.com/legal/vpnhood-client/privacy-policy/
+
+Estamos Aqui para Si 24 Horas por Dia!
+
+A equipa de apoio ao cliente dedicada do VpnHood está disponível 24/7 para o ajudar. Se tiver dúvidas ou preocupações, contacte-nos em support@vpnhood.com. Estamos sempre aqui para ajudar!
+
+Contribuir: https://github.com/vpnhood/VpnHood

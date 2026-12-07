@@ -1,0 +1,10 @@
+Gratuita e open source, senza pubblicità.
+Funziona senza privilegi di amministratore: completamente in sandbox, senza driver e senza processi con attendibilità totale.
+Ospita la tua VPN: esegui un server VpnHood e condividi le chiavi di accesso con familiari e amici.
+Nessun account e nessun login: aggiungi una chiave di accesso e connettiti.
+Nessun registro della tua attività di navigazione, dei siti web che visiti o del tuo traffico.
+Modalità camuffamento: il tuo traffico sembra una normale navigazione web, quindi le reti difficilmente capiscono che usi una VPN.
+Split tunneling per paese, dominio, indirizzo IP e rete locale.
+Protocolli di trasporto TCP, UDP e QUIC, con IPv4 e IPv6.
+DNS personalizzato e proxy SOCKS o HTTP.
+Avvio rapido dal menu Start: connessione con un solo clic.

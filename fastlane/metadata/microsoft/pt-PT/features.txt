@@ -1,0 +1,10 @@
+Gratuito e de código aberto, sem anúncios.
+Funciona sem direitos de administrador: totalmente isolada em sandbox, sem controlador e sem processo de confiança total.
+Aloje a sua própria VPN: execute um servidor VpnHood e partilhe chaves de acesso com a sua família e amigos.
+Sem conta e sem início de sessão: adicione uma chave de acesso e ligue-se.
+Sem registos da sua atividade de navegação, dos sites que visita ou do seu tráfego.
+Modo invisível: o seu tráfego parece navegação web comum, pelo que as redes dificilmente detetam que utiliza uma VPN.
+Túnel dividido por país, domínio, endereço IP e rede local.
+Transportes TCP, UDP e QUIC, com IPv4 e IPv6.
+DNS personalizado e proxies SOCKS ou HTTP.
+O Início rápido no menu Iniciar liga com um clique.

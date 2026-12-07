@@ -1,0 +1,1 @@
+Client VPN self-hosted, sicuro e open source. Richiede una chiave di accesso. Basato sul motore VpnHood!, open source.

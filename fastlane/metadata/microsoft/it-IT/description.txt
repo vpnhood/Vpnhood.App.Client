@@ -1,0 +1,70 @@
+NOTA: Questa app RICHIEDE UNA CHIAVE DI ACCESSO.
+
+VpnHood! CLIENT è una soluzione VPN veloce, sicura e affidabile basata su VpnHood! ENGINE, open source e la prima VPN sviluppata interamente con la piattaforma .NET.
+
+È un'applicazione client che stabilisce tunnel crittografati e sicuri verso un server VPN utilizzando il protocollo VpnHood. Il protocollo VpnHood non ha impronte digitali e non può essere rilevato dai filtri di censura.
+
+Per usare questa app è necessaria una chiave di accesso. Puoi ottenerla nei seguenti modi:
+
+• Ottieni chiavi di accesso da amici o community che le distribuiscono.
+
+• Acquista chiavi di accesso per te o per i tuoi amici da venditori terzi.
+
+• Configura il tuo server VpnHood su un servizio di hosting e crea autonomamente le chiavi di accesso.
+
+
+Caratteristiche principali:
+
+• Gratis e senza pubblicità: VpnHood! è open source, completamente gratuita e priva di annunci.
+
+• Facile da usare: Connettiti a VpnHood! con un semplice clic sul pulsante di connessione.
+
+• Avvio rapido: "VpnHood! CLIENT - Quick Launch" nel menu Start apre l'app e si connette subito.
+
+• Veloce e sicura (La velocità può variare a seconda del provider del server e della tua connessione Internet.)
+
+• Open Source: Basata sul motore open source VpnHood (su GitHub), VpnHood! è trasparente e affidabile.
+
+• Prima VPN in .NET: VpnHood! è la prima app VPN al mondo sviluppata con la piattaforma .NET, a dimostrazione di innovazione ed eccellenza tecnica.
+
+• Supporto IPv4 e IPv6: Garantisce massima compatibilità e prestazioni.
+
+
+Opzioni personalizzabili:
+
+• Modalità camuffamento: Maschera il tuo traffico VPN da normale traffico web, rendendolo resistente all'ispezione profonda dei pacchetti, così la connessione resta affidabile sulle reti con restrizioni.
+
+• Split Tunneling per paese: Escludi il traffico del tuo paese dal tunnel, così i servizi locali che rifiutano IP stranieri continuano a funzionare e le connessioni locali restano veloci.
+
+• Split Tunneling per domini: Scegli quali indirizzi web passano attraverso il tunnel VPN e quali restano fuori.
+
+• Split Tunneling per indirizzi IP: Includi o escludi dal traffico VPN specifici indirizzi IP host.
+
+• Split Tunneling per rete locale: Escludi la tua rete locale per mantenere l'accesso alle risorse locali mentre usi VpnHood!.
+
+• DNS personalizzato: Modifica il server DNS predefinito specificandone uno tuo.
+
+• TCP, UDP e QUIC: Scegli il protocollo di trasporto che offre le prestazioni migliori sulla tua rete.
+
+• Supporto proxy: Instrada la connessione tramite proxy SOCKS o HTTP, inseriti manualmente o presi dalle impostazioni del dispositivo.
+
+
+Perché scegliere VpnHood!?
+
+• Non rilevabile: Il protocollo VpnHood! è progettato per aggirare i filtri di censura. È un protocollo sicuro senza alcuna impronta digitale. I suoi schemi di traffico sono identici a quelli dei normali siti web HTTPS, il che lo rende praticamente indistinguibile.
+
+• In costante evoluzione: VpnHood! si impegna a migliorare e innovare continuamente, per garantirti un accesso a Internet libero e senza censure. Prova VpnHood! oggi stesso e scopri la vera libertà del web!
+
+La tua privacy:
+
+VpnHood! CLIENT non richiede un account e non chiede mai informazioni personali. Non registriamo la tua attività di navigazione, i siti web che visiti o il contenuto del tuo traffico.
+
+L'app può inviare dati anonimi di utilizzo e diagnostica (come versione dell'app, lingua, risultati di connessione e messaggi di errore) per aiutarci a trovare e risolvere i problemi. Sono identificati solo da un ID pseudonimo, non dal tuo nome o dai tuoi recapiti, e puoi disattivarne l'invio in qualsiasi momento in Impostazioni > Privacy. Non vendiamo mai i tuoi dati né li condividiamo con terze parti per i loro scopi.
+
+Informativa sulla privacy: https://www.vpnhood.com/legal/vpnhood-client/privacy-policy/
+
+Siamo a tua disposizione 24 ore su 24!
+
+Il team di supporto clienti dedicato di VpnHood è disponibile 24/7 per aiutarti. Per qualsiasi domanda o dubbio, contattaci all'indirizzo support@vpnhood.com. Siamo sempre qui per aiutarti!
+
+Contribuisci: https://github.com/vpnhood/VpnHood

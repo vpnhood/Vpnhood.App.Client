@@ -1,0 +1,10 @@
+Kostenlos und Open Source, ohne Werbung.
+Läuft ohne Administratorrechte: vollständig in einer Sandbox, ohne Treiber und ohne Full-Trust-Prozess.
+Hosten Sie Ihr eigenes VPN: Betreiben Sie einen VpnHood-Server und teilen Sie Zugangsschlüssel mit Familie und Freunden.
+Kein Konto, keine Anmeldung: Zugangsschlüssel hinzufügen und verbinden.
+Keine Protokolle Ihrer Browseraktivitäten, der besuchten Websites oder Ihres Datenverkehrs.
+Tarnmodus: Ihr Datenverkehr sieht aus wie normales Surfen, sodass Netzwerke kaum erkennen, dass Sie ein VPN nutzen.
+Split-Tunneling nach Land, Domain, IP-Adresse und lokalem Netzwerk.
+Transportprotokolle TCP, UDP und QUIC, mit IPv4 und IPv6.
+Benutzerdefinierter DNS sowie SOCKS- oder HTTP-Proxys.
+Schnellstart im Startmenü verbindet mit einem Klick.

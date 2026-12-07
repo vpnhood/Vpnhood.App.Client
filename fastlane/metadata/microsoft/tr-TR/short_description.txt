@@ -1,0 +1,1 @@
+Kendi sunucunuz için güvenli ve açık kaynaklı VPN istemcisi. Erişim anahtarı gerektirir. Açık kaynaklı VpnHood! ENGINE altyapısıyla çalışır.

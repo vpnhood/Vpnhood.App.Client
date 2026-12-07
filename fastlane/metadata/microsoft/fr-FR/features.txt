@@ -1,0 +1,10 @@
+Gratuit et open source, sans publicité.
+Fonctionne sans droits d'administrateur : entièrement en bac à sable, sans pilote ni processus de confiance totale.
+Hébergez votre propre VPN : faites tourner un serveur VpnHood et partagez des clés d'accès avec votre famille et vos amis.
+Ni compte ni identification : ajoutez une clé d'accès et connectez-vous.
+Aucun journal de votre activité de navigation, des sites que vous visitez ou de votre trafic.
+Mode furtif : votre trafic ressemble à une navigation web ordinaire, si bien que les réseaux peuvent difficilement savoir que vous utilisez un VPN.
+Split tunneling par pays, domaine, adresse IP et réseau local.
+Transports TCP, UDP et QUIC, avec IPv4 et IPv6.
+DNS personnalisé, et proxys SOCKS ou HTTP.
+Lancement rapide dans le menu Démarrer : connexion en un clic.

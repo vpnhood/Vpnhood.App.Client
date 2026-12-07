@@ -1,0 +1,70 @@
+REMARQUE : Cette application NÉCESSITE UNE CLÉ D'ACCÈS.
+
+VpnHood! CLIENT est une solution VPN rapide, sécurisée et fiable propulsée par le VpnHood! ENGINE, open source et premier VPN développé entièrement avec la plateforme .NET.
+
+C'est une application client qui établit des tunnels chiffrés et sécurisés vers des serveurs VpnHood via le protocole VpnHood. Le protocole VpnHood n'a aucune empreinte et ne peut pas être détecté par les filtres de censure.
+
+Une clé d'accès est requise pour utiliser cette application. Vous pouvez en obtenir une de plusieurs façons :
+
+• Obtenez des clés d'accès auprès d'amis ou de communautés qui en distribuent.
+
+• Achetez des clés d'accès pour vous ou vos amis auprès de revendeurs tiers.
+
+• Installez votre propre serveur VpnHood chez un hébergeur et créez vous-même vos clés d'accès.
+
+
+Fonctionnalités clés :
+
+• Gratuit et sans pub : VpnHood! est open source, entièrement gratuit et sans publicité.
+
+• Simple d'utilisation : Connectez-vous à VpnHood! d'un simple clic sur le bouton de connexion.
+
+• Lancement rapide : « VpnHood! CLIENT - Quick Launch » dans le menu Démarrer ouvre l'application et se connecte aussitôt.
+
+• Rapide et sécurisé (La vitesse peut varier selon le fournisseur du serveur et votre connexion Internet.)
+
+• Open source : Basé sur le moteur open source VpnHood (sur GitHub), VpnHood! est transparent et fiable.
+
+• Premier VPN en .NET : VpnHood! est la première application VPN au monde développée avec la plateforme .NET, un gage d'innovation et d'excellence technique.
+
+• Prise en charge IPv4 et IPv6 : Compatibilité et performances maximales.
+
+
+Options personnalisables :
+
+• Mode furtif : Déguise votre trafic VPN en trafic web classique et le rend résistant à l'inspection approfondie des paquets, pour que la connexion reste fiable sur les réseaux restreints.
+
+• Split tunneling par pays : Gardez le trafic vers votre propre pays hors du tunnel, pour que les services locaux qui refusent les IP étrangères continuent de fonctionner et que les connexions locales restent rapides.
+
+• Split tunneling par domaine : Choisissez quelles adresses de sites web passent par le tunnel VPN et lesquelles restent en dehors.
+
+• Split tunneling par adresse IP : Incluez ou excluez des adresses IP d'hôte spécifiques du trafic VPN.
+
+• Split tunneling pour le réseau local : Excluez votre réseau local pour garder l'accès à vos ressources locales tout en utilisant VpnHood!.
+
+• DNS personnalisé : Modifiez le serveur DNS par défaut en en spécifiant le vôtre.
+
+• TCP, UDP et QUIC : Choisissez le protocole de transport le plus performant sur votre réseau.
+
+• Prise en charge des proxys : Faites passer votre connexion par des proxys SOCKS ou HTTP, saisis manuellement ou repris des paramètres de votre appareil.
+
+
+Pourquoi choisir VpnHood!?
+
+• Indétectable : Le protocole VpnHood! est conçu pour contourner les filtres de censure. C'est un protocole sécurisé, sans aucune empreinte. Ses schémas de trafic ressemblent exactement à ceux des sites HTTPS ordinaires, ce qui le rend pratiquement impossible à distinguer.
+
+• En constante évolution : VpnHood! s'engage à s'améliorer et à innover en permanence pour vous offrir un accès à Internet sans restrictions ni censure. Essayez VpnHood! dès aujourd'hui et découvrez la vraie liberté du web !
+
+Votre vie privée :
+
+VpnHood! CLIENT ne requiert aucun compte et ne demande jamais d'informations personnelles. Nous n'enregistrons ni votre activité de navigation, ni les sites que vous visitez, ni le contenu de votre trafic.
+
+L'application peut envoyer des données d'utilisation et de diagnostic anonymes – comme la version de l'application, la langue, les résultats de connexion et les messages d'erreur – afin que nous puissions trouver et corriger les problèmes. Ces données ne sont identifiées que par un identifiant pseudonyme, et non par votre nom ou vos coordonnées, et vous pouvez désactiver cet envoi à tout moment dans Paramètres > Confidentialité. Nous ne vendons jamais vos données et ne les partageons pas avec des tiers à leurs propres fins.
+
+Politique de confidentialité : https://www.vpnhood.com/legal/vpnhood-client/privacy-policy/
+
+À votre écoute 24/7 !
+
+L'équipe d'assistance dédiée de VpnHood est disponible 24/7 pour vous aider. Pour toute question ou préoccupation, contactez-nous à support@vpnhood.com. Nous sommes toujours là pour vous aider !
+
+Contribuer : https://github.com/vpnhood/VpnHood
