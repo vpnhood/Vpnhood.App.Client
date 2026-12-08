@@ -57,6 +57,7 @@
     "isKillSwitchSupported": false,
     "killSwitchOffScriptPath": null,
     "isAutomaticUpdateSupported": false,
+    "automaticUpdateTime": null,
     "alwaysOnSupport": "None"
   },
   "intentFeatures": {
