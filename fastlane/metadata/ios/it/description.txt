@@ -17,7 +17,7 @@ Caratteristiche principali:
 
 • Gratis e senza pubblicità: VpnHood! è open source, completamente gratuita e priva di annunci.
 
-• Facile da usare: Connettiti a VpnHood! con un semplice tocco.
+• Facile da usare: Connettiti a VpnHood! con un solo pulsante.
 
 • Veloce e sicura (La velocità può variare a seconda del server e della connessione.)
 

@@ -17,7 +17,7 @@ Temel Özellikler:
 
 • Reklamsız ve Ücretsiz: VpnHood! açık kaynaklıdır, tamamen ücretsizdir ve reklam içermez.
 
-• Kullanımı Kolay: Bağlan düğmesine basit bir dokunuşla VpnHood! bağlanabilirsiniz.
+• Kullanımı Kolay: Bağlan düğmesine basarak VpnHood! bağlanabilirsiniz.
 
 • Hızlı ve Güvenli (Hız, sunucu sağlayıcısına ve internet bağlantınıza göre değişebilir.)
 
