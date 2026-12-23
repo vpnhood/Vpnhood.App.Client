@@ -1,2 +1,3 @@
-* Fix: „Auf Update prüfen“ meldet nicht mehr, dass nicht geprüft werden konnte, wenn es keine neuere Version gibt
-* Fix: Antwortet der Store unter Android nicht, versucht es der nächste Kauf erneut, statt dass jeder Versuch bis zum Neustart der App scheiterte; die Tarife und „Kauf wiederherstellen“ warten höchstens 30 Sekunden
+* Update: Die App öffnet sich schneller, ohne schwarzen Bildschirm zwischen Logo und Startseite
+* Fix: Auf langsamen Handys schlägt das Verbinden nicht mehr fehl und schließt die App nicht mehr, während das VPN startet
+* Fix: Die Kachel in den Schnelleinstellungen friert auf langsamen Handys nicht mehr ein

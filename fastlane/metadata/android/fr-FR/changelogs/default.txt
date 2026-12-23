@@ -1,2 +1,3 @@
-* Correctif : Vérifier les mises à jour n'indique plus un échec de vérification quand il n'existe pas de version plus récente
-* Correctif : Sur Android, quand la boutique ne répond pas, l'achat suivant réessaie, alors que chaque essai échouait jusqu'au redémarrage de l'app ; les offres et Restaurer l'achat cessent d'attendre après 30 secondes
+* Mise à jour : L'app s'ouvre plus vite, sans écran noir entre le logo et la page d'accueil
+* Correctif : Sur les téléphones lents, la connexion n'échoue plus et ne ferme plus l'app au démarrage du VPN
+* Correctif : La tuile des Paramètres rapides ne se fige plus sur les téléphones lents

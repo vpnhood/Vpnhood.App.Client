@@ -1,2 +1,3 @@
-* Fix: Check for update no longer says it could not check when there is no newer version
-* Fix: On Android, when the store did not answer, the next purchase tries again, where every try failed until the app was restarted; the plans and Restore stop waiting after 30 seconds
+* Update: The app opens faster, with no black screen between the logo and the home page
+* Fix: On slow phones, connecting no longer fails or closes the app while the VPN starts
+* Fix: The Quick Settings tile no longer freezes on slow phones

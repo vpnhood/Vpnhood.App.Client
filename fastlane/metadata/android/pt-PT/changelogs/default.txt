@@ -1,2 +1,3 @@
-* Correção: Verificar atualização já não diz que não conseguiu verificar quando não há uma versão mais recente
-* Correção: No Android, quando a loja não responde, a compra seguinte tenta de novo, onde antes cada tentativa falhava até a app ser reiniciada; os planos e Restaurar compra deixam de esperar após 30 segundos
+* Atualização: A app abre mais depressa, sem ecrã preto entre o logótipo e a página inicial
+* Correção: Em telemóveis lentos, a ligação já não falha nem fecha a app enquanto a VPN arranca
+* Correção: O mosaico das Definições rápidas já não bloqueia em telemóveis lentos

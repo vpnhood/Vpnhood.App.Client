@@ -1,2 +1,3 @@
-* Düzeltme: Güncellemeyi kontrol et, daha yeni bir sürüm olmadığında artık kontrol edemediğini söylemiyor
-* Düzeltme: Android'de mağaza yanıt vermediğinde sonraki satın alma yeniden deniyor, önceden uygulama yeniden başlatılana kadar her deneme başarısız oluyordu; planlar ve Satın Alımı Geri Yükle 30 saniye sonra beklemeyi bırakıyor
+* Güncelleme: Uygulama daha hızlı açılıyor; logo ile ana sayfa arasında siyah ekran görünmüyor
+* Düzeltme: Yavaş telefonlarda VPN başlarken bağlantı artık başarısız olmuyor ve uygulama kapanmıyor
+* Düzeltme: Hızlı Ayarlar kutucuğu yavaş telefonlarda artık donmuyor
