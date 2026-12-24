@@ -1,3 +1,1 @@
-* Mise à jour : L'app s'ouvre plus vite, sans écran noir entre le logo et la page d'accueil
-* Correctif : Sur les téléphones lents, la connexion n'échoue plus et ne ferme plus l'app au démarrage du VPN
-* Correctif : La tuile des Paramètres rapides ne se fige plus sur les téléphones lents
+* Correctif : Un bouton qui ouvre un menu ne ferme plus l'app, et un appui long dans un champ de texte propose de nouveau Coller

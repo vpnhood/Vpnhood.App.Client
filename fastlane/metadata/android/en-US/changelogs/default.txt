@@ -1,3 +1,1 @@
-* Update: The app opens faster, with no black screen between the logo and the home page
-* Fix: On slow phones, connecting no longer fails or closes the app while the VPN starts
-* Fix: The Quick Settings tile no longer freezes on slow phones
+* Fix: A button that opens a menu no longer closes the app, and a long press in a text box offers Paste again

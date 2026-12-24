@@ -1,3 +1,1 @@
-* Update: Die App öffnet sich schneller, ohne schwarzen Bildschirm zwischen Logo und Startseite
-* Fix: Auf langsamen Handys schlägt das Verbinden nicht mehr fehl und schließt die App nicht mehr, während das VPN startet
-* Fix: Die Kachel in den Schnelleinstellungen friert auf langsamen Handys nicht mehr ein
+* Fix: Eine Schaltfläche, die ein Menü öffnet, schließt die App nicht mehr, und langes Drücken in einem Textfeld bietet wieder Einfügen an
